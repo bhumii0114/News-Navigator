@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="News Navigator - Your source for the latest news across various categories">
+    <title>News Navigator - Latest News</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="app-header">
+        <div class="header-container">
+            <h1 class="app-title">News Navigator</h1>
+            
+            <!-- Navigation Bar -->
+            <nav class="navbar">
+                <ul class="nav-categories">
+                    <li><a href="#" class="nav-link" data-category="general">General</a></li>
+                    <li><a href="#" class="nav-link" data-category="tech">Tech</a></li>
+                    <li><a href="#" class="nav-link" data-category="business">Business</a></li>
+                    <li><a href="#" class="nav-link" data-category="sports">Sports</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+            <form id="search-form" class="search-form">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    class="search-input" 
+                    placeholder="Search news..." 
+                    aria-label="Search news articles"
+                >
+                <button type="submit" class="search-btn" aria-label="Submit search">
+                    Search
+                </button>
+            </form>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Loading Indicator with Spinner -->
+        <div id="loading" class="loading" aria-live="polite" aria-label="Loading news articles">
+            <div class="spinner"></div>
+            <p>Loading news...</p>
+        </div>
+
+        <!-- Error Message Container (optional) -->
+        <div id="error-message" class="error-message" role="alert" aria-live="assertive"></div>
+
+        <!-- News Container -->
+        <section id="news-container" class="news-container">
+            <!-- News cards will be injected here dynamically -->
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+        <p>&copy; 2026 News Navigator. All rights reserved.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
